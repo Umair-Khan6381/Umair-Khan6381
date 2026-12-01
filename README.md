@@ -1,17 +1,5 @@
 💫 About Me:
-I'm an aspiring Cloud & DevOps Engineer passionate about cloud infrastructure, automation, and software development.
-
-I enjoy working with modern technologies, exploring cloud platforms, and building practical projects that improve my technical skills.
-
-☁️ Exploring cloud platforms, especially Microsoft Azure
-
-⚙️ Learning DevOps, CI/CD and infrastructure automation
-
-🐳 Working with Docker, Linux, Git and Terraform
-
-💻 Interested in web development and backend technologies
-
-🚀 Building hands-on projects and continuously learning
+\# 👋 Hi, I'm Umair Ullah!\<br>\<br>### 🚀 Cloud & DevOps Enthusiast | Aspiring Cloud Engineer | Developer\<br>\<br>Welcome to my GitHub! I'm passionate about technology, cloud computing, automation, and building solutions that solve real-world problems.\<br>\<br>I enjoy exploring new technologies, developing practical projects, and continuously improving my technical skills. My goal is to build reliable, scalable, and secure applications while growing as a Cloud & DevOps Engineer.\<br>\<br>### 💻 About Me\<br>\<br>- ☁️ Exploring \*\*Cloud Computing & Microsoft Azure\*\*\<br>- ⚙️ Learning and implementing \*\*DevOps practices and CI/CD automation\*\*\<br>- 🐳 Working with \*\*Docker, Linux, Git, and Terraform\*\*\<br>- 💻 Interested in \*\*Web Development and Software Engineering\*\*\<br>- 🔧 Building real-world projects and hands-on technical solutions\<br>- 📚 Always learning, experimenting, and improving my skills\<br>- 🎯 Focused on becoming a skilled \*\*Cloud & DevOps Engineer\*\*\<br>\<br>### 🛠️ Technologies & Tools\<br>\<br>\*\*Cloud & DevOps\*\*\<br>- Microsoft Azure\<br>- Docker\<br>- Terraform\<br>- CI/CD Pipelines\<br>- Azure DevOps\<br>\<br>\*\*Development\*\*\<br>- JavaScript\<br>- TypeScript\<br>- React.js\<br>- Node.js\<br>- HTML5 & CSS3\<br>\<br>\*\*Tools & Platforms\*\*\<br>- Git & GitHub\<br>- Linux\<br>- VS Code\<br>- MongoDB\<br>- MySQL\<br>\<br>### 🚀 Featured Projects\<br>\<br>- 🌐 \*\*Portfolio Website\*\* – Showcasing my skills and development journey.\<br>- 🎓 \*\*School Learning Management System\*\* – A responsive LMS frontend built with React.\<br>- ☁️ \*\*Azure Infrastructure\*\* – Hands-on cloud infrastructure practice.\<br>- 🚗 \*\*Bageria Cars\*\* – A web development project.\<br>\<br>### 📈 My Philosophy\<br>\<br>> "Great things are built through curiosity, consistency, continuous learning, and the courage to experiment."\<br>\<br>I believe every project is an opportunity to learn something new and every challenge is a chance to become better.\<br>\<br>### 🤝 Let's Connect\<br>\<br>I'm always interested in learning, collaborating, sharing knowledge, and connecting with people in the tech community.\<br>\<br>⭐ Thanks for visiting my profile! Feel free to explore my repositories and follow my journey.
 
 
 \## 🌐 Socials:
